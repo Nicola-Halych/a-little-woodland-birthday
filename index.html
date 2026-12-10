@@ -18,7 +18,7 @@
   <main class="stage">
     <section class="scene is-active" data-scene="intro" aria-label="Начало">
       <div class="scene-content intro-card">
-        <p class="eyebrow">a little woodland story</p>
+        <p class="eyebrow">Приветик</p>
         <div class="bunny bunny-large" aria-hidden="true">
           <svg class="bunny-art" viewBox="0 0 116 135" role="presentation">
             <ellipse cx="43" cy="31" rx="11" ry="31" fill="#e8e1cf" transform="rotate(13 43 31)"/>
@@ -33,16 +33,15 @@
           </svg>
         </div>
         <h1>У меня для тебя<br><em>кое-что есть...</em></h1>
-        <p class="subtle">Маленькое волшебство уже ждёт тебя</p>
-        <button class="primary-btn" data-goto="envelope">Начать путешествие <span>✦</span></button>
+        <button class="primary-btn" data-goto="envelope">Далее <span>✦</span></button>
         <div class="sprig sprig-left" aria-hidden="true">❧</div><div class="sprig sprig-right" aria-hidden="true">❧</div>
       </div>
     </section>
 
     <section class="scene" data-scene="envelope" aria-label="Письмо">
       <div class="scene-content">
-        <p class="eyebrow">a letter for you</p>
-        <h2>Для тебя <em>с теплом</em></h2>
+        <p class="eyebrow">Письмо для тебя</p>
+        <h2>Для <em>лучшей подруги</em></h2>
         <button class="envelope-button" id="envelope-btn" aria-label="Открыть конверт" aria-expanded="false">
           <span class="envelope" id="envelope"><span class="letter-peek">С Днём Рождения</span><span class="envelope-back"></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax">♧</span></span>
         </button>
@@ -52,19 +51,19 @@
 
     <section class="scene" data-scene="letter" aria-label="Поздравление">
       <article class="paper-card">
-        <span class="corner-leaf">❧</span><p class="eyebrow">a note from the heart</p>
+        <span class="corner-leaf">❧</span><p class="eyebrow">от души</p>
         <h2>С Днём <em>Рождения!</em></h2>
         <div class="divider">✦ ❧ ✦</div>
-        <p>Пусть каждый день приносит тебе что-то прекрасное. Пусть рядом всегда будут люди, которые дарят тепло, моменты, от которых хочется улыбаться, и мечты, которые обязательно сбываются.</p>
-        <p>Желаю тебе побольше маленьких чудес, искреннего счастья, вдохновения и самых тёплых воспоминаний!</p>
-        <p class="signature">С самым тёплым пожеланием <span>♡</span></p>
+        <p>Как бы сложно ни было загадывать желания такой прекрасной девушке как ты, я попробую. Я надеюсь будущее будет ярче и прекрасней настоящего, я желаю тебе отсутствия проблем. Я уверен, ты останешься такой же крутой и красивой.</p>
+        <p>Что важнее, я желаю тебе чтобы кто нибудь из твоих друзей оказался скрытым миллиардером или ты сама им станешь, бесконечного весельяи и кроликов!</p>
+        <p class="signature">Поздравляю <span>♡</span></p>
         <button class="primary-btn" data-goto="cake">А теперь — загадай желание <span>✦</span></button>
       </article>
     </section>
 
     <section class="scene" data-scene="cake" aria-label="Торт со свечами">
       <div class="scene-content cake-scene">
-        <p class="eyebrow">make a little wish</p><h2>Загадай <em>желание!</em></h2>
+        <p class="eyebrow">время желаний</p><h2>Загадай <em>желание!</em></h2>
         <p class="subtle">Погаси все свечи по одной</p>
         <div class="cake-wrap" id="cake" data-lit="5">
           <div class="candles">
@@ -77,14 +76,14 @@
           <div class="cake-top"><span>❀</span><span>✦</span><span>❀</span></div>
           <div class="cake-tier tier-one"></div><div class="cake-tier tier-two"></div><div class="cake-plate"></div>
         </div>
-        <div class="wish-message" id="wish" aria-live="polite"><p>Пусть оно обязательно сбудется! ✨</p><button class="primary-btn" data-goto="meadow">Посмотрим, что дальше <span>✦</span></button></div>
+        <div class="wish-message" id="wish" aria-live="polite"><p>То что ты загадала обязательно сбудется! ✨</p><button class="primary-btn" data-goto="meadow">Посмотрим, что дальше <span>✦</span></button></div>
         <p class="subtle" id="blow-hint">Коснись каждой свечи</p>
       </div>
     </section>
 
     <section class="scene meadow-scene" data-scene="meadow" aria-label="Лесная поляна">
       <div class="scene-content meadow-content">
-        <p class="eyebrow">somewhere in the woods</p><h2>В каждом дне есть место<br><em>маленькому чуду</em></h2>
+        <p class="eyebrow">кстати кролики</p><h2>Я не мог не добавить <br><em>это милое чудо</em></h2>
         <button class="bunny-button" id="bunny-button" aria-label="Поприветствовать кролика">
           <span class="bunny bunny-meadow" aria-hidden="true">
             <svg class="bunny-art" viewBox="0 0 116 135" role="presentation">
@@ -101,7 +100,7 @@
             </svg>
           </span>
         </button>
-        <p class="subtle">Нажми на кролика — он приготовил для тебя привет</p>
+        <p class="subtle">Можешь попробовать нажать на него он будет еще энергичнее</p>
         <button class="primary-btn" data-goto="finale">Последнее послание <span>✦</span></button>
         <div class="grass" aria-hidden="true">✿　♧　✾　♧　✿　♧　✾</div>
       </div>
@@ -109,7 +108,7 @@
 
     <section class="scene" data-scene="finale" aria-label="Финальное поздравление">
       <article class="paper-card finale-card">
-        <p class="eyebrow">and one last thing...</p><div class="bunny bunny-small" aria-hidden="true">
+        <p class="eyebrow">самое важное...</p><div class="bunny bunny-small" aria-hidden="true">
           <svg class="bunny-art" viewBox="0 0 116 135" role="presentation">
             <ellipse cx="43" cy="31" rx="11" ry="31" fill="#e8e1cf" transform="rotate(13 43 31)"/>
             <ellipse cx="73" cy="31" rx="11" ry="31" fill="#e8e1cf" transform="rotate(-13 73 31)"/>
@@ -124,8 +123,8 @@
         </div>
         <h2>И <em>помни...</em></h2>
         <div class="divider">✦ ❧ ✦</div>
-        <p>Ты заслуживаешь всего самого прекрасного.</p>
-        <p>Пусть в твоей жизни всегда будет место для радости, любви, доброты, исполнения желаний и маленьких волшебных моментов.</p>
+        <p>Совершеннолетняя жизнь, я надеюсь она будет прекрасной.</p>
+        <p>А по хорошему, супер бесконечной удачи, ты лучшая бро, best, perfect, просто мега бизнесвумэн, продолжай в том же духе .</p>
         <p class="signature">С Днём Рождения! <span>♡</span></p>
         <button class="primary-btn" data-goto="intro">Прочитать ещё раз <span>↻</span></button>
       </article>
