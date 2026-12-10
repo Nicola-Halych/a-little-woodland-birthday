@@ -23,14 +23,7 @@ h1 em,h2 em{color:var(--gold);font-weight:500}
 .intro-card{border:1px solid #c7a66a55;border-radius:48% 48% 28px 28px;padding:48px 24px 40px;background:linear-gradient(180deg,#244c36aa,#173d2c22);box-shadow:inset 0 0 50px #c7a66a0c,0 30px 90px #071a12aa}
 .sprig{position:absolute;color:var(--sage);font-family:Georgia,serif;font-size:5rem;opacity:.65;top:48%;pointer-events:none}.sprig-left{left:-8px;transform:rotate(-35deg)}.sprig-right{right:-8px;transform:scaleX(-1) rotate(-35deg)}
 .bunny{position:relative;width:116px;height:135px;margin:12px auto 25px;filter:drop-shadow(0 10px 12px #071b1380);animation:bunnyFloat 4s ease-in-out infinite}
-.bunny .head{position:absolute;width:72px;height:65px;left:22px;top:37px;background:#e8e1cf;border-radius:48% 48% 45% 45%;z-index:3}
-.bunny .ear{position:absolute;top:0;width:25px;height:68px;background:linear-gradient(90deg,#d9d0bc,#f0e9d8);border-radius:70% 70% 45% 45%;transform-origin:bottom;z-index:2}
-.ear-left{left:31px;transform:rotate(-13deg)}.ear-right{right:30px;transform:rotate(12deg)}
-.bunny .head:before,.bunny .head:after{content:"";position:absolute;top:29px;width:5px;height:7px;border-radius:50%;background:#344a37}.bunny .head:before{left:22px}.bunny .head:after{right:22px}
-.bunny .head i{position:absolute;width:7px;height:5px;border-radius:50%;background:#bd887d;left:33px;top:42px}
-.bunny .head b{position:absolute;left:31px;top:47px;width:10px;height:6px;border-bottom:1px solid #8a7262;border-radius:50%}
-.bunny .body{position:absolute;bottom:0;left:26px;width:65px;height:57px;background:#e5decc;border-radius:48% 48% 40% 40%;z-index:1}
-.bunny .tail{position:absolute;right:9px;bottom:18px;width:24px;height:24px;border-radius:50%;background:#f3eddf;border:3px solid #d9d0bc;z-index:4}
+.bunny-art{display:block;width:100%;height:100%;overflow:visible}
 .bunny-large{transform:scale(1.05);margin-top:30px}
 .bunny-small{transform:scale(.75);margin:0 auto -8px}
 .envelope-button{border:0;background:none;padding:20px;cursor:pointer;margin:20px auto 0}
@@ -75,7 +68,7 @@ h1 em,h2 em{color:var(--gold);font-weight:500}
 .bunny-button{border:0;background:transparent;cursor:pointer;padding:10px;margin:18px auto 0;display:block}
 .bunny-meadow{transform:scale(1.45);margin:30px auto 38px}
 .bunny-button.hop .bunny-meadow{animation:hop .65s var(--ease)}
-.bunny-button.hop .ear-right{animation:earWiggle .5s ease}
+
 .grass{position:absolute;bottom:0;left:0;right:0;color:#8fa88a88;letter-spacing:.6em;font-size:1.7rem;white-space:nowrap;overflow:hidden}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:8;overflow:hidden}
 .confetti span{position:absolute;top:-12px;width:7px;height:12px;background:var(--gold);animation:fall 3s linear forwards}
