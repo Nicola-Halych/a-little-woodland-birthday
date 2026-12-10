@@ -68,6 +68,13 @@ h1 em,h2 em{color:var(--gold);font-weight:500}
 .bunny-button{border:0;background:transparent;cursor:pointer;padding:10px;margin:18px auto 0;display:block}
 .bunny-meadow{transform:scale(1.45);margin:30px auto 38px}
 .bunny-button.hop .bunny-meadow{animation:hop .65s var(--ease)}
+.bunny-meadow .arm{transform-origin:26px 104px;animation:wave 3.8s ease-in-out infinite}
+.bunny-meadow .ear{transform-origin:58px 58px}
+.bunny-meadow .ear-left{transform-origin:46px 58px}
+.bunny-meadow .ear-right{transform-origin:70px 58px}
+.bunny-button.hop .arm{animation:waveFast .65s ease-in-out}
+.bunny-button.hop .ear-left{animation:earLeft .65s ease-in-out}
+.bunny-button.hop .ear-right{animation:earRight .65s ease-in-out}
 
 .grass{position:absolute;bottom:0;left:0;right:0;color:#8fa88a88;letter-spacing:.6em;font-size:1.7rem;white-space:nowrap;overflow:hidden}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:8;overflow:hidden}
@@ -77,3 +84,8 @@ h1 em,h2 em{color:var(--gold);font-weight:500}
 @media(max-width:520px){.scene{padding:18px 16px}.scene-content{padding:20px 6px}.intro-card{padding:38px 15px 32px}.sprig{font-size:3.4rem}.paper-card{padding:38px 25px}.paper-card:before{inset:12px}.cake-wrap{height:260px}.cake-plate{bottom:10px}.tier-one{bottom:26px}.tier-two{bottom:122px}.cake-top{bottom:185px}.candles{bottom:192px}.bunny-meadow{transform:scale(1.2)}.bunny-button.hop .bunny-meadow{animation:hopMobile .65s var(--ease)}}
 @keyframes hopMobile{0%,100%{translate:0 0}45%{translate:0 -38px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+@keyframes wave{0%,62%,100%{transform:rotate(0)}8%,24%,40%,54%{transform:rotate(-26deg)}16%,32%,47%{transform:rotate(6deg)}}
+@keyframes waveFast{0%,100%{transform:rotate(0)}15%,50%,85%{transform:rotate(-30deg)}32%,68%{transform:rotate(8deg)}}
+@keyframes earLeft{40%,70%{transform:rotate(-9deg)}}
+@keyframes earRight{40%,70%{transform:rotate(9deg)}}
+@media(prefers-reduced-motion:reduce){.bunny-meadow .arm{animation:none;transform:rotate(-18deg)}.bunny,.bunny-button.hop .bunny-meadow{animation:none}}

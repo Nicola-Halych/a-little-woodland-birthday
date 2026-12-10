@@ -86,7 +86,20 @@
       <div class="scene-content meadow-content">
         <p class="eyebrow">somewhere in the woods</p><h2>В каждом дне есть место<br><em>маленькому чуду</em></h2>
         <button class="bunny-button" id="bunny-button" aria-label="Поприветствовать кролика">
-          <span class="bunny bunny-meadow"><span class="ear ear-left"></span><span class="ear ear-right"></span><span class="head"><i></i><b></b></span><span class="body"></span><span class="tail"></span></span>
+          <span class="bunny bunny-meadow" aria-hidden="true">
+            <svg class="bunny-art" viewBox="0 0 116 135" role="presentation">
+              <g class="ear ear-left"><ellipse cx="43" cy="31" rx="11" ry="31" fill="#e8e1cf" transform="rotate(13 43 31)"/></g>
+              <g class="ear ear-right"><ellipse cx="73" cy="31" rx="11" ry="31" fill="#e8e1cf" transform="rotate(-13 73 31)"/></g>
+              <ellipse cx="58" cy="104" rx="31" ry="29" fill="#e5decc"/>
+              <circle cx="58" cy="66" r="34" fill="#e8e1cf"/>
+              <circle cx="46" cy="63" r="3.2" fill="#344a37"/>
+              <circle cx="70" cy="63" r="3.2" fill="#344a37"/>
+              <ellipse cx="58" cy="75" rx="4" ry="3" fill="#bd887d"/>
+              <path d="M54 81 Q58 85 62 81" fill="none" stroke="#8a7262" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="91" cy="106" r="11" fill="#f3eddf" stroke="#d9d0bc" stroke-width="3"/>
+              <g class="arm"><ellipse cx="17" cy="86" rx="8.5" ry="19" fill="#ece5d3" stroke="#d9d0bc" stroke-width="2.5" transform="rotate(-14 17 86)"/></g>
+            </svg>
+          </span>
         </button>
         <p class="subtle">Нажми на кролика — он приготовил для тебя привет</p>
         <button class="primary-btn" data-goto="finale">Последнее послание <span>✦</span></button>
